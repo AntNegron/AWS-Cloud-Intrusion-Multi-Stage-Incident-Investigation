@@ -7,6 +7,15 @@
 
 ---
 
+## 📖 Table of Contents
+* [Executive Summary](#-executive-summary)
+* [Investigation Lifecycle](#-investigation-lifecycle)
+* [MITRE ATT&CK Mapping](#-mitre-attck-mapping)
+* [Indicators of Compromise](#-indicators-of-compromise)
+* [Remediation](#-remediation)
+
+---
+
 ## 🛡️ Executive Summary
 This repository documents a comprehensive investigation into a multi-stage enterprise intrusion. The incident originated from a **publicly leaked IAM access key** and escalated into **EC2 resource hijacking (cryptomining)** and **lateral movement** to internal user endpoints. 
 
