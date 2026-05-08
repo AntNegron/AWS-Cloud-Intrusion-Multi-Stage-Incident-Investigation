@@ -8,11 +8,11 @@
 ---
 
 ## 📖 Table of Contents
-* [Executive Summary](#-executive-summary)
-* [Investigation Lifecycle](#-investigation-lifecycle)
-* [MITRE ATT&CK Mapping](#-mitre-attck-mapping)
-* [Indicators of Compromise](#-indicators-of-compromise)
-* [Remediation](#-remediation)
+* [Executive Summary](#executive-summary)
+* [Investigation Lifecycle](#investigation-lifecycle)
+* [MITRE ATT&CK Mapping](#mitre-attck-mapping)
+* [Indicators of Compromise](#indicators-of-compromise)
+* [Remediation](#recommended-remediation)
 
 ---
 
