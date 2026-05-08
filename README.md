@@ -8,11 +8,13 @@
 ---
 
 ## 📖 Table of Contents
-* [Executive Summary](#executive-summary)
-* [Investigation Lifecycle](#investigation-lifecycle)
-* [MITRE ATT&CK Mapping](#mitre-attck-mapping)
-* [Indicators of Compromise](#indicators-of-compromise)
-* [Remediation](#recommended-remediation)
+* [Executive Summary](#-executive-summary)
+* [Technical Environment](#-technical-environment)
+* [Investigation Lifecycle](#-investigation-lifecycle)
+* [MITRE ATT&CK Mapping](#-mitre-attck-mapping)
+* [Indicators of Compromise](#-indicators-of-compromise)
+* [Remediation](#-recommended-remediation)
+* [Artifacts & Evidence](#-artifacts--evidence)
 
 ---
 
@@ -75,10 +77,10 @@ The attacker successfully moved from the cloud plane to the workload plane, comp
 ---
 
 ## 📈 Recommended Remediation
-1.  **Immediate Identity Revocation:** Rotated all exposed AWS Access Keys and enforced MFA for the `web_admin` account.
-2.  **Resource Cleanup:** Terminated all unauthorized EC2 instances identified in the triage report.
-3.  **Secrets Management:** Implemented **AWS Secrets Manager** and integrated **GitHub Secret Scanning** to prevent future credential exposure.
-4.  **Detection Improvement:** Created a Splunk alert to trigger on `Anomalous CPU Usage + Mining DNS Correlation`.
+1. **Immediate Identity Revocation:** Rotated all exposed AWS Access Keys and enforced MFA for the `web_admin` account.
+2. **Resource Cleanup:** Terminated all unauthorized EC2 instances identified in the triage report.
+3. **Secrets Management:** Implemented **AWS Secrets Manager** and integrated **GitHub Secret Scanning** to prevent future credential exposure.
+4. **Detection Improvement:** Created a Splunk alert to trigger on `Anomalous CPU Usage + Mining DNS Correlation`.
 
 ---
 
