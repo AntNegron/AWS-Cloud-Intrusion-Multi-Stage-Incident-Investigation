@@ -85,6 +85,6 @@ The attacker successfully moved from the cloud plane to the workload plane, comp
 ---
 
 ## 📁 Artifacts & Evidence
-* **[Triage Report](evidence/Triage_Report.pdf):** Full incident summary and timeline.
-* **[Investigation Notes](evidence/Investigation_Notes.pdf):** Deep dive into Splunk queries and raw log analysis.
-* **[Log Evidence](evidence/log_evidence_sample.csv):** CSV export of suspicious process logs from endpoint `hoth`.
+* **[Triage Report](https://docs.google.com/document/d/1DiAKTSNzTu6WWkQ1aXYWv68vSDhNidvjR-dLrA6hCfY/edit?usp=sharing):** Full incident summary and timeline.
+* **[Investigation Notes](https://docs.google.com/document/d/1UNgVd852u7Kp7m6miIptk-BhrApVTR91g4nYsje6WwI/edit?usp=sharing):** Deep dive into Splunk queries and raw log analysis.
+* **[Log Evidence](https://docs.google.com/spreadsheets/d/1EROKuaaSqYv7OAQffdq_M5MJxSTKquBil5tip0dUBUA/edit?usp=sharing):** CSV export of suspicious process logs from endpoint `hoth`.
